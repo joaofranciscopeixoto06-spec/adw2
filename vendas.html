@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendas - Jet Calçados</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <img src="imagens/Logo da Jet Calçados.png" alt="Jet Calçados" class="logo">
+    <nav>
+      <ul>
+        <li><a href="principal.html">Início</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="vendas.html" class="ativo">Vendas</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="vendas">
+      <h2>Finalizar Compra</h2>
+      <form class="form-venda">
+        <label>Nome Completo:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Produto Desejado:</label>
+        <input type="text" required>
+
+        <label>Quantidade:</label>
+        <input type="number" min="1" value="1" required>
+
+        <button type="submit" class="botao">Enviar Pedido</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Jet Calçados. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
